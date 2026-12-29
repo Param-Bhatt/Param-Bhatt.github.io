@@ -1,0 +1,6 @@
+# Original private résumé and audit materials remain local.
+documents/Param-Bhatt-Resume.pdf
+docs/
+
+# Locally retained legacy assets, excluded from the public repository.
+.private-portfolio/

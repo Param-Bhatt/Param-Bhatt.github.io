@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2576 >>
+stream
+0.09 0.13 0.20 rg
+BT /F2 23 Tf 48 750 Td (Param Bhatt) Tj ET
+BT /F2 11 Tf 48 722 Td (Backend Engineer II \(SDE II\) | Backend and distributed systems) Tj ET
+BT /F1 10 Tf 48 706 Td (padb19122000@gmail.com | github.com/Param-Bhatt | linkedin.com/in/param-bhatt) Tj ET
+BT /F1 10 Tf 48 691 Td (param-bhatt.github.io) Tj ET
+BT /F2 15 Tf 48 669 Td (Professional experience) Tj ET
+BT /F2 12 Tf 48 649 Td (Tide | Backend Engineer II | Dec 2025 - Present) Tj ET
+BT /F1 10 Tf 48 632 Td (Lead delivery of scheduled savings transfers supporting 3,000+ members and) Tj ET
+BT /F1 10 Tf 48 617 Td (4,000+ recurring transfers; delivered independent savings account opening.) Tj ET
+BT /F1 10 Tf 48 602 Td (Evaluate batch processing performance and own testing, rollout and operation.) Tj ET
+BT /F2 12 Tf 48 582 Td (Phenom People | Product Development Engineer | Mar 2024 - Aug 2025) Tj ET
+BT /F1 10 Tf 48 565 Td (Led migration of a Spring MVC monolith with 50+ APIs into six microservices.) Tj ET
+BT /F1 10 Tf 48 550 Td (Consolidated ingestion from 16+ Kafka topics; data lag improved from 24 hours) Tj ET
+BT /F1 10 Tf 48 535 Td (to near real time. Optimized analytical queries to approximately 200-300 ms.) Tj ET
+BT /F1 10 Tf 48 520 Td (Automated a developer workflow, reducing 8-10 hours to approximately 2 hours.) Tj ET
+BT /F2 12 Tf 48 500 Td (Amazon | Software Development Engineer | Jul 2022 - Oct 2023) Tj ET
+BT /F1 10 Tf 48 483 Td (Helped launch multi-region authentication adopted by 20+ engineering teams) Tj ET
+BT /F1 10 Tf 48 468 Td (across 30+ countries. Contributed to cloud deployments and monitoring.) Tj ET
+BT /F2 10 Tf 48 453 Td (Software Development Engineer Intern | Jan 2022 - Jun 2022) Tj ET
+BT /F1 10 Tf 48 438 Td (Developed 15+ Spring MVC APIs; contributed to modernization and tooling.) Tj ET
+BT /F2 15 Tf 48 417 Td (Education) Tj ET
+BT /F1 10 Tf 48 397 Td (BITS Pilani, Hyderabad Campus | B.E. Electronics and Instrumentation, 2018-2022) Tj ET
+BT /F2 15 Tf 48 376 Td (Technical skills) Tj ET
+BT /F1 10 Tf 48 356 Td (Java, Spring Boot, Spring MVC, REST, PostgreSQL, Citus, Kafka, Kafka Streams,) Tj ET
+BT /F1 10 Tf 48 341 Td (AWS, Python, SQL, Docker, Kubernetes, CI/CD, testing, observability,) Tj ET
+BT /F1 10 Tf 48 326 Td (distributed systems, idempotency, event-driven architecture and reliability.) Tj ET
+BT /F2 15 Tf 48 305 Td (Earlier experience) Tj ET
+BT /F1 10 Tf 48 285 Td (BITS Hyderabad Student Welfare Division, IISc Visualization and Graphics Lab,) Tj ET
+BT /F1 10 Tf 48 270 Td (Cuemath; backend and web development, campus services and automation.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3024
+%%EOF

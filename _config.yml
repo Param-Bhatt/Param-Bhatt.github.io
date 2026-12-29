@@ -1,0 +1,33 @@
+# Exclude original source materials and screenshots from the GitHub Pages site output.
+exclude:
+  - docs
+  - scripts
+  - resume-make
+  - documents/Param-Bhatt-Resume.pdf
+  - documents/Param__resume.pdf
+  - 'documents/Param Bhatt- Resume.pdf'
+  - images/amazon-scrape.png
+  - images/swd-new.jfif
+  - images/swd-app.jpeg
+  - images/counsellor.jpg
+  - images/vgl.jpg
+  - images/pearl.png
+  - images/airo-2019.png
+  - images/arena-2020.jfif
+  - images/gsca.jpg
+  - images/khel-maha-kumbh.png
+  - images/guj-state-yoga.jfif
+  - images/parth-activities.jfif
+  - images/tanayQuiz.png
+  - images/paramQuiz.png
+  - images/g-img.jpg
+  - images/pdf-generator.jpg
+  - images/selenium-scraper.jpg
+  - images/stock-predictor.png
+  - images/airdc-anagram.png
+  - images/github-logo.png
+  - images/rubik-cube.jpg
+  - images/ray-tracer.png
+  - images/solar-system.jpg
+  - images/binary-tree.PNG
+  - .private-portfolio
